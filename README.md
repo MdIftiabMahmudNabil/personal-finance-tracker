@@ -430,5 +430,4 @@ Created as a comprehensive learning project for:
 ---
 
 **Start tracking your finances today and take control of your money!**
-#   p e r s o n a l - f i n a n c e - t r a c k e r  
- 
+#
